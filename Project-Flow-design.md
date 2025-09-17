@@ -11,7 +11,7 @@
 
 ## 2. Overview of the project
  
-<TruckSheba is a digital platform that connects truck drivers (acting like Uber drivers) with companies or individuals that need to transport goods.> 
+TruckSheba is a digital platform that connects truck drivers (acting like Uber drivers) with companies or individuals that need to transport goods. 
 **Target platform:** Web / Mobile / PC
 **Visual style:** Minimal  
 
