@@ -1,27 +1,29 @@
 # Project Flow Design — <PROJECT TITLE>
 
 ## 1. Team and Title Details
-- **Project title:** <PROJECT TITLE>
+- **Project title:** <TruckSheba>
 - **Team members:**
-  - Alice — @alice-github — Overview, Flow
-  - Bob — @bob-github — Assets, Images
-  - Sadat — @sadat — UI, Usage
+  - Sadat — @SadatRahin — UI, Usage
+  - Shafee Ahmed — @Shafee-Ahmed — Overview, Flow
+  - Ibnul Labib — @labib334 — Assets, Images
+  - Shadman Shakib Shaan -@shakib02265 - Asset, Images
+  - Usama Ifaj Nafiue - @nafiue12 - Flow  
 
 ## 2. Overview of the project
-A short description (2–4 sentences):  
-<Write a short story / objective here>.  
-**Target platform:** (e.g., Web / Mobile / PC)  
-**Visual style:** (e.g., Minimal, Cartoon)  
-**Audio style:** (e.g., Background music + click SFX)
+ 
+<TruckSheba is a digital platform that connects truck drivers (acting like Uber drivers) with companies or individuals that need to transport goods.
+>.  
+**Target platform:** Web / Mobile / PC
+**Visual style:** Minimal  
 
 ## 3. Project flow screens and flow
 **Screens:**  
 - Homepage  
 - Main Menu  
 - Login / Register  
-- Gameplay / Main Activity  
-- Settings / Options  
-- Credits / Exit
+- Admin / Customer / Drivers   
+- Payment / Options  
+- Bookings / Cancellaition 
 
 **Flow (simple):**  
 Homepage → Main Menu (click "Menu")  
