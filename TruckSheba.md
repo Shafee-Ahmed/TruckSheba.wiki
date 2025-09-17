@@ -30,4 +30,7 @@ TruckSheba is a digital platform that connects truck drivers (acting like Uber d
 - Bookings / Cancellaition 
 <br><img src="Resource/Image/Booking.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>
 
+-Flow Diagram
+<img src="Resource/Image/DFD.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>
+
 
