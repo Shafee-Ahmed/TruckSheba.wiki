@@ -1,4 +1,4 @@
-![alt](url)# Project Flow Design — TruckSheba
+# Project Flow Design — TruckSheba
 
 ## 1. Team and Title Details
 - **Project title:** TruckSheba
@@ -17,20 +17,21 @@ TruckSheba is a digital platform that connects truck drivers (acting like Uber d
 ## 3. Project flow screens and flow
 **Screens:**  
 - Homepage
-<br><img src="Resource/Image/homepage.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>  
+<br><img src="Resource/Image/homepage.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/>  
 - Main Menu  
 <br><img src="Resource/Image/MainMenu.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> 
  
 - Login / Register
-<br><img src="Resource/Image/login.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/>  <br>
+<br><img src="Resource/Image/login.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/>  
   
 
 - Payment / Options 
-<br><img src="Resource/Image/Payment.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br> 
+<br><img src="Resource/Image/Payment.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> 
 - Bookings / Cancellaition 
-<br><img src="Resource/Image/Booking.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>
+<br><img src="Resource/Image/Booking.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> 
 
--Flow Diagram
-<img src="Resource/Image/DFD.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>
+- Flow Diagram
+
+<br><img src="Resource/Image/DFD.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> 
 
 
