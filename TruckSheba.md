@@ -1,4 +1,4 @@
-# Project Flow Design — TruckSheba
+![alt](url)# Project Flow Design — TruckSheba
 
 ## 1. Team and Title Details
 - **Project title:** TruckSheba
@@ -14,7 +14,6 @@
 TruckSheba is a digital platform that connects truck drivers (acting like Uber drivers) with companies or individuals that need to transport goods. 
 **Target platform:** Web / Mobile / PC
 **Visual style:** Minimal  
-
 ## 3. Project flow screens and flow
 **Screens:**  
 - Homepage  
@@ -23,4 +22,5 @@ TruckSheba is a digital platform that connects truck drivers (acting like Uber d
 - Admin / Customer / Drivers   
 - Payment / Options  
 - Bookings / Cancellaition 
+![Login](Resource\Image\login.jpg)
 
