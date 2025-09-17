@@ -17,7 +17,7 @@ TruckSheba is a digital platform that connects truck drivers (acting like Uber d
 ## 3. Project flow screens and flow
 **Screens:**  
 - Homepage
-![Homepage](Resource/Image/homepage.jpg)   
+<br><img src="Resource/Image/homepage.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>  
 - Main Menu  
 <br><img src="Resource/Image/MainMenu.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> 
  
