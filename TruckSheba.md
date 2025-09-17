@@ -22,5 +22,5 @@ TruckSheba is a digital platform that connects truck drivers (acting like Uber d
 - Admin / Customer / Drivers   
 - Payment / Options  
 - Bookings / Cancellaition 
-![Login](Resource\Image\login.jpg)
+![Login](Resource/Image/login.jpg)
 
