@@ -19,11 +19,15 @@ TruckSheba is a digital platform that connects truck drivers (acting like Uber d
 - Homepage
 ![Homepage](Resource/Image/homepage.jpg)   
 - Main Menu  
-![MainMenu](Resource/Image/MainMenu.jpg) 
+<img src="Resource/Image/MainMenu.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>
+ 
 - Login / Register
-<img src="Resource/Image/login.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/>  
-- Admin / Customer / Drivers   
-- Payment / Options  
+<img src="Resource/Image/login.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/>  <br>
+  
+<img src="Resource/Image/.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>
+- Payment / Options 
+<img src="Resource/Image/Payment.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br> 
 - Bookings / Cancellaition 
+<img src="Resource/Image/Booking.jpg" alt="TruckSheba Screen Flow" width="600" height="400"/> <br>
 
 
