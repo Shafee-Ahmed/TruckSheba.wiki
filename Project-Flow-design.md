@@ -1,7 +1,7 @@
-# Project Flow Design — <TruckSheba>
+# Project Flow Design — TruckSheba
 
 ## 1. Team and Title Details
-- **Project title:** <TruckSheba>
+- **Project title:** TruckSheba
 - **Team members:**
   - Sadat — @SadatRahin — UI, Usage
   - Shafee Ahmed — @Shafee-Ahmed — Overview, Flow
