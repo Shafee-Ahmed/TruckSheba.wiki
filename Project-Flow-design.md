@@ -6,8 +6,8 @@
   - Sadat — @SadatRahin — UI, Usage
   - Shafee Ahmed — @Shafee-Ahmed — Overview, Flow
   - Ibnul Labib — @labib334 — Assets, Images
-  - Shadman Shakib Shaan -@shakib02265 - Asset, Images
-  - Usama Ifaj Nafiue - @nafiue12 - Flow  
+  - Shadman Shakib Shaan — @shakib02265 — Asset, Images
+  - Usama Ifaj Nafiue — @nafiue12 — Flow  
 
 ## 2. Overview of the project
  
