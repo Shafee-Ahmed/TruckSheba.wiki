@@ -14,10 +14,10 @@
 
 ## Actions
 
-| Action                     | Allocated Team Member(s) | Deadline   |
-|----------------------------|--------------------------|------------|
-| Works on Project function  | SH                       | 14/09/2025 |
-| Works on Project function  | US                       | 14/09/2025 |
-| Works on Project function  | LB                       | 14/09/2025 |
-| Works on Project function  | RH                       | 14/09/2025 |
-| Works on Project function  | SF                       | 14/09/2025 |
+| Action                                                          | Allocated Team Member(s) | Deadline   |
+|-----------------------------------------------------------------|--------------------------|------------|
+| Create a comprehensive document outlining the Documentation Tool| SH                       | 14/09/2025 |
+| Create a comprehensive document outlining the Documentation Tool| US                       | 14/09/2025 |
+| Create a comprehensive document outlining the Documentation Tool| LB                       | 14/09/2025 |
+| Create a comprehensive document outlining the Coding Standards  | RH                       | 14/09/2025 |
+| Create a comprehensive document outlining the Coding Standards  | SF                       | 14/09/2025 |
