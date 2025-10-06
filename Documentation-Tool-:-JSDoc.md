@@ -1,11 +1,11 @@
 # 🧠 JSDoc Documentation
 
-**Author:** Sumaita Binte Shorif (SB)  
+**Author:** Shadman Shakib Shaan  
 **Logo:** ![JSDoc Logo](https://jsdoc.app/static/logo.png)
 
 ---
 
-## 📘 Introduction
+## Introduction
 
 ### What is JSDoc?
 
@@ -20,7 +20,7 @@ This helps teams understand:
 
 ---
 
-## 🧩 Basic Syntax
+## Basic Syntax
 
 JSDoc uses a syntax similar to JavaDoc and other documentation tools. It involves adding **special comments** to your code using a specific format.
 
@@ -68,7 +68,7 @@ function area(width, height) {
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### How to Install JSDoc
 
@@ -86,7 +86,7 @@ npm install --save-dev jsdoc
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Adding Documentation Comments
 
@@ -114,12 +114,12 @@ function greetUser(name) {
 }
 ```
 
-💡 **Tip:**  
+**Tip:**  
 The more descriptive your JSDoc comments, the more helpful your generated API documentation will be!
 
 ---
 
-## 📤 Exporting Documentation
+## Exporting Documentation
 
 After adding comments, generate your documentation website using the command:
 
@@ -139,13 +139,13 @@ This will create a **documentation website** (by default, inside a folder named 
 
 ## 📺 Example Tutorial
 
-🎥 **Click to Watch:** [JSDoc Documentation Tutorial (YouTube)](https://www.youtube.com/results?search_query=JSDoc+tutorial)
+**Click to Watch:** [JSDoc Documentation Tutorial (YouTube)](https://www.youtube.com/results?search_query=JSDoc+tutorial)
 
 ---
 
-## ✅ Advantages and Disadvantages
+## Advantages and Disadvantages
 
-### ✅ Advantages
+### Advantages
 
 #### 1. Self-Documentation
 - **Advantage:** JSDoc embeds documentation directly within code.
@@ -165,7 +165,7 @@ This will create a **documentation website** (by default, inside a folder named 
 
 ---
 
-### ❌ Disadvantages
+### Disadvantages
 
 #### 1. Overhead in Code Maintenance
 - **Disadvantage:** Requires additional effort to maintain documentation.
@@ -185,7 +185,7 @@ This will create a **documentation website** (by default, inside a folder named 
 
 ---
 
-## 🧾 Summary
+## Summary
 
 | Aspect | Benefit |
 |---------|----------|
@@ -198,7 +198,7 @@ In conclusion, **JSDoc** is a powerful tool that enhances code clarity, maintain
 
 ---
 
-## 📚 References
+## References
 
 - [Official JSDoc Website](https://jsdoc.app/)
 - [GitHub JSDoc Repository](https://github.com/jsdoc/jsdoc)
@@ -206,5 +206,4 @@ In conclusion, **JSDoc** is a powerful tool that enhances code clarity, maintain
 
 ---
 
-**© 2025 Sumaita Binte Shorif (SB)**  
-_Developed for educational and documentation purposes._
+
