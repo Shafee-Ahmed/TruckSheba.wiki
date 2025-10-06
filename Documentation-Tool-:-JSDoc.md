@@ -36,6 +36,53 @@ function add(a, b) {
 }
 ```
 
+/**
+ * Subtracts one number from another.
+ * @param {number} a - The number to subtract from.
+ * @param {number} b - The number to subtract.
+ * @returns {number} The result of a minus b.
+ * @example
+ * // returns 2
+ * subtract(5, 3);
+ */
+function subtract(a, b) {
+  return a - b;
+}
+
+/**
+ * Multiplies two numbers together.
+ * @param {number} a - The first number.
+ * @param {number} b - The second number.
+ * @returns {number} The product of a and b.
+ * @example
+ * // returns 15
+ * multiply(5, 3);
+ */
+function multiply(a, b) {
+  return a * b;
+}
+
+/**
+ * Divides one number by another.
+ * @param {number} a - The dividend (number to be divided).
+ * @param {number} b - The divisor (number to divide by).
+ * @returns {number} The result of a divided by b.
+ * @throws {Error} If the divisor is 0.
+ * @example
+ * // returns 2
+ * divide(6, 3);
+ */
+function divide(a, b) {
+  if (b === 0) throw new Error("Division by zero is not allowed.");
+  return a / b;
+}
+
+// Example outputs
+console.log("Add:", add(5, 3));          // 8
+console.log("Subtract:", subtract(5, 3)); // 2
+console.log("Multiply:", multiply(5, 3)); // 15
+console.log("Divide:", divide(6, 3));     // 2
+
 ---
 
 ## 🏷️ Common Tags and Types
@@ -137,7 +184,7 @@ This will create a **documentation website** (by default, inside a folder named 
 
 ---
 
-## 📺 Example Tutorial
+## Example Tutorial
 
 **Click to Watch:** [JSDoc Documentation Tutorial (YouTube)](https://www.youtube.com/results?search_query=JSDoc+tutorial)
 
