@@ -1,7 +1,7 @@
-# 🧠 JSDoc Documentation
+# JSDoc Documentation
 
 **Author:** Shadman Shakib Shaan  
-**Logo:** ![JSDoc Logo](https://jsdoc.app/static/logo.png)
+**Logo:** ![JSDoc Logo](https://velog.velcdn.com/images/boyon99/post/895c88d1-73cf-4df3-9437-d7f8fa66798b/image.jpg)
 
 ---
 
