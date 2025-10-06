@@ -34,7 +34,6 @@ JSDoc uses a syntax similar to JavaDoc and other documentation tools. It involve
 function add(a, b) {
   return a + b;
 }
-```
 
 /**
  * Subtracts one number from another.
@@ -84,6 +83,9 @@ console.log("Multiply:", multiply(5, 3)); // 15
 console.log("Divide:", divide(6, 3));     // 2
 
 ---
+
+```
+
 
 ## 🏷️ Common Tags and Types
 
