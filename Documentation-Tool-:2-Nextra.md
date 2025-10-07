@@ -1,7 +1,3 @@
----
-title: "Nextra Documentation"
-description: "A complete guide to Nextra — a modern documentation framework built on Next.js for creating beautiful, fast, and customizable docs websites."
----
 
 # 📘 Nextra Documentation
 
