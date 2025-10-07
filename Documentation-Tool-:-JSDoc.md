@@ -1,6 +1,6 @@
 # JSDoc Documentation
 
-**Author:** Shadman Shakib Shaan, Sadat Rahin, Shafee Ahmed, Ibnul Labib, Usama Nafiue 
+**Author:** Shadman Shakib Shaan, Sadat Rahin, Shafee Ahmed, Ibnul Labib, Usama Nafiue<br> 
 **Logo:** ![JSDoc Logo](https://velog.velcdn.com/images/boyon99/post/895c88d1-73cf-4df3-9437-d7f8fa66798b/image.jpg)
 
 
