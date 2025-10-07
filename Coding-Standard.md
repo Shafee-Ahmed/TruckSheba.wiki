@@ -1,6 +1,5 @@
 # TruckSheba JavaScript Coding Standards
 
-(Based on Airbnb JavaScript Style Guide, customized for TruckSheba project)
 
 ## 1. Naming Conventions
 
