@@ -45,4 +45,4 @@ npx create-next-app my-docs
 npm install nextra nextra-theme-docs
 # or
 yarn add nextra nextra-theme-docs
-
+```
