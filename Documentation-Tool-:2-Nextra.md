@@ -3,7 +3,7 @@
 
 **Authors:** Shadman Shakib Shaan, Sadat Rahin, Shafee Ahmed, Ibnul Labib, Usama Nafiue  
 **Logo:**  
-<img src="https://raw.githubusercontent.com/shuding/nextra/main/public/banner.png" width="600" alt="Nextra Logo">
+<img src="https://github.com/github/explore/blob/main/topics/nextra/nextra.png?raw=true">
 ## Introduction
 
 ### What is Nextra?
