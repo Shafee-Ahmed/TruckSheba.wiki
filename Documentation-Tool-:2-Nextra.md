@@ -38,7 +38,7 @@ It’s the same engine used by **Next.js Docs**, **Vercel Docs**, and **Tailwind
 
 ## Installation
 
-### Create a New Project
+
 
 ```bash
 npx create-next-app my-docs
@@ -46,3 +46,5 @@ npm install nextra nextra-theme-docs
 # or
 yarn add nextra nextra-theme-docs
 ```
+
+##Configure Nextra
