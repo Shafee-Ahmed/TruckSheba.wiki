@@ -1,13 +1,22 @@
-## 📊 TruckSheba Documentation Tools
+# 📊 TruckSheba Documentation Tools
 
-You can **view** or **download** the presentation below:
-
-📄 [Download Documentation_Tools_TruckSheba.pptx](../blob/main/Documentation_Tools_TruckSheba.pptx?raw=true)
-
-[![Download PPTX](https://img.shields.io/badge/Download-PowerPoint-blue?style=for-the-badge&logo=microsoft-powerpoint)](../blob/main/Documentation_Tools_TruckSheba.pptx?raw=true)
+This section provides the **TruckSheba Documentation Tools Presentation**.  
+You can either **view it online** (embedded view via Google Drive) or **download** the `.pptx` file directly.
 
 ---
 
-### ℹ️ About
-This PowerPoint contains details about the **Documentation Tools** used in the **TruckSheba** project.  
-Click the link or the button above to download and view the file.
+## 🔹 View Presentation Online
+
+> 🖥️ Upload your PowerPoint file to Google Drive →  
+> Open it → click **File → Share → Publish to the web → Embed**  
+> Then replace the iframe link below with your own.
+
+```html
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vYourFileID/embed?start=false&loop=false&delayms=3000" 
+        frameborder="0" 
+        width="900" 
+        height="500" 
+        allowfullscreen="true" 
+        mozallowfullscreen="true" 
+        webkitallowfullscreen="true">
+</iframe>
