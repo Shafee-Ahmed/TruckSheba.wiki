@@ -43,3 +43,10 @@ It’s the same engine used by **Next.js Docs**, **Vercel Docs**, and **Tailwind
 ```bash
 npx create-next-app my-docs
 
+##Install Nextra
+
+```bash
+npm install nextra nextra-theme-docs
+# or
+yarn add nextra nextra-theme-docs
+
