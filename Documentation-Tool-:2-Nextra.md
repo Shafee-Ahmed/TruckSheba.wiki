@@ -47,4 +47,4 @@ npm install nextra nextra-theme-docs
 yarn add nextra nextra-theme-docs
 ```
 
-##Configure Nextra
+#Configure Nextra
