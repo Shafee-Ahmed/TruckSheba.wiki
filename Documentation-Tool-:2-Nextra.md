@@ -1,5 +1,5 @@
 
-# 📘 Nextra Documentation
+# Nextra Documentation
 
 **Authors:** Shadman Shakib Shaan, Sadat Rahin, Shafee Ahmed, Ibnul Labib, Usama Nafiue  
 **Logo:**  
@@ -7,7 +7,7 @@
 
 ---
 
-## 🧩 Introduction
+## Introduction
 
 ### What is Nextra?
 
@@ -25,23 +25,23 @@ It’s the same engine used by **Next.js Docs**, **Vercel Docs**, and **Tailwind
 
 ---
 
-## 🧱 Core Features
+## Core Features
 
 | Feature | Description |
 |----------|-------------|
-| 🪶 **MDX Support** | Write content using Markdown with embedded React components. |
-| 🎨 **Beautiful Themes** | Comes with built-in documentation and blog themes. |
-| ⚡ **Powered by Next.js** | Supports all Next.js features like fast refresh, routing, and SEO. |
-| 🧭 **Automatic Sidebar & TOC** | Generates navigation automatically from your file structure. |
-| 🔍 **Search Ready** | Supports Algolia and custom search providers. |
-| 🌗 **Dark Mode** | Built-in theme toggling support. |
-| 🧩 **Extensible** | Easily extend with React components and custom layouts. |
+| **MDX Support** | Write content using Markdown with embedded React components. |
+| **Beautiful Themes** | Comes with built-in documentation and blog themes. |
+| **Powered by Next.js** | Supports all Next.js features like fast refresh, routing, and SEO. |
+| **Automatic Sidebar & TOC** | Generates navigation automatically from your file structure. |
+| **Search Ready** | Supports Algolia and custom search providers. |
+| **Dark Mode** | Built-in theme toggling support. |
+| **Extensible** | Easily extend with React components and custom layouts. |
 
 ---
 
 ## ⚙️ Installation
 
-### 1️⃣ Create a New Project
+### Create a New Project
 
 ```bash
 npx create-next-app my-docs
