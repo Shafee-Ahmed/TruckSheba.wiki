@@ -1,7 +1,8 @@
 # JSDoc Documentation
 
-**Author:** Shadman Shakib Shaan  
+**Author:** Shadman Shakib Shaan, Sadat Rahin, Shafee Ahmed, Ibnul Labib, Usama Nafiue 
 **Logo:** ![JSDoc Logo](https://velog.velcdn.com/images/boyon99/post/895c88d1-73cf-4df3-9437-d7f8fa66798b/image.jpg)
+Logo: <img src="https://velog.velcdn.com/images/boyon99/post/895c88d1-73cf-4df3-9437-d7f8fa66798b/image.jpg" width="150" alt="JSDoc Logo">
 
 ---
 
@@ -188,7 +189,7 @@ This will create a **documentation website** (by default, inside a folder named 
 
 ## Example Tutorial
 
-**Click to Watch:** [JSDoc Documentation Tutorial (YouTube)](https://www.youtube.com/results?search_query=JSDoc+tutorial)
+**Click to Watch:** [JSDoc Documentation Tutorial (YouTube)](https://www.youtube.com/watch?v=Nqv6UkTROak&t=1s)
 
 ---
 
