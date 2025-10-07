@@ -39,7 +39,7 @@ It’s the same engine used by **Next.js Docs**, **Vercel Docs**, and **Tailwind
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### Create a New Project
 
