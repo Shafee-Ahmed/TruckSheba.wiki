@@ -2,10 +2,15 @@
 
 You can **view** or **download** the document below:
 
-📘 [View PDF Online](https://cdn.jsdelivr.net/gh/Shafee-Ahmed/TruckSheba@main/Software_Requirements_Specification.1.pdf)
+📘 [View PDF Online](https://drive.google.com/file/d/1nVAwdKxdqmqZIYIdvTkxLexZTLSA60nn/preview)
 
-📥 [Download PDF](https://github.com/Shafee-Ahmed/TruckSheba/raw/main/Software_Requirements_Specification.1.pdf)
+📥 [Download PDF (Private Repo)](https://github.com/Shafee-Ahmed/TruckSheba/raw/main/Software_Requirements_Specification.1.pdf)
 
 ---
 
-<iframe src="https://cdn.jsdelivr.net/gh/Shafee-Ahmed/TruckSheba@main/Software_Requirements_Specification.1.pdf" width="100%" height="700px"></iframe>
+### 🔍 Inline Preview
+<iframe src="https://drive.google.com/file/d/1nVAwdKxdqmqZIYIdvTkxLexZTLSA60nn/preview" width="100%" height="700px" allow="autoplay"></iframe>
+
+---
+
+![Download PDF Badge](https://img.shields.io/badge/Download-PDF-blue?style=for-the-badge&logo=adobe-acrobat-reader)
