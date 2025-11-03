@@ -1,6 +1,4 @@
-# Unit Testing Documentation (Jest)
 
-*Jump to bottom*
 
 ---
 
