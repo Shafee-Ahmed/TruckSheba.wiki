@@ -40,3 +40,7 @@ To run all tests:
 ```bash
 npm test
 ```
+
+## Example Component to Test
+
+Here’s a simple tripService.js file from TruckSheba that calculates trip fares.
