@@ -45,8 +45,10 @@ npm test
 
 Here’s a simple tripService.js file from TruckSheba that calculates trip fares.
 
-<img width="804" height="478" alt="image" src="https://github.com/user-attachments/assets/c9d1c110-0e38-4a5a-8d2d-2081d9731148" />
+<img width="816" height="404" alt="image" src="https://github.com/user-attachments/assets/768a608d-b722-4651-9439-63dabff7c062" />
 
 
+## Writing the Test File
+Now we’ll create a file called tripService.test.js to test the function above.
 
 
