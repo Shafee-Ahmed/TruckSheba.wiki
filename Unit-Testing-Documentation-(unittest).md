@@ -37,4 +37,6 @@ npm install --save-dev jest
 ```
 
 To run all tests:
+```bash
 npm test
+```
