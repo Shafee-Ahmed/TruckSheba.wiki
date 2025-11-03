@@ -70,3 +70,10 @@ You can also test a class, such as the Truck model in our system.
 
 
 You have to add documentation for each test file and its test cases. You can find how to add documentation for test file from [here](https://github.com/Shafee-Ahmed/TruckSheba/wiki/Documentation-Tool-:-JSDoc)
+
+## Video Link
+[Click Here](https://www.youtube.com/watch?v=x6NUZ8dc9Qg)
+
+
+## Jest Official Website
+[Click Here](https://jestjs.io/)
