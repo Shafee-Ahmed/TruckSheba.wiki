@@ -34,5 +34,7 @@ npm install --save-dev jest
   "test": "jest"
 }
 
+```
+
 To run all tests:
 npm test
