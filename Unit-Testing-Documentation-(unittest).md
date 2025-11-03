@@ -59,3 +59,8 @@ When you run npm test, Jest displays this output:
 <img width="1092" height="901" alt="image" src="https://github.com/user-attachments/assets/4e229dd4-171a-4026-89f2-9978e2289bf8" />
 
 ## Adding Tests for a Class
+You can also test a class, such as the Truck model in our system.
+<img width="537" height="463" alt="image" src="https://github.com/user-attachments/assets/9c6dd58f-595f-4ed4-9e6f-e6be5952ab84" />
+
+
+<img width="665" height="406" alt="image" src="https://github.com/user-attachments/assets/2a8379a8-4e20-4e86-8a11-0783851a2fa7" />
