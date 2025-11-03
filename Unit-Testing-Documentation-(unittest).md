@@ -20,7 +20,7 @@ For JavaScript-based projects like ours, we use the **Jest** framework — a fas
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 To set up Jest for TruckSheba, follow these steps:
 
@@ -44,3 +44,9 @@ npm test
 ## Example Component to Test
 
 Here’s a simple tripService.js file from TruckSheba that calculates trip fares.
+
+<img width="804" height="478" alt="image" src="https://github.com/user-attachments/assets/c9d1c110-0e38-4a5a-8d2d-2081d9731148" />
+
+
+
+
