@@ -51,4 +51,11 @@ Here’s a simple tripService.js file from TruckSheba that calculates trip fares
 ## Writing the Test File
 Now we’ll create a file called tripService.test.js to test the function above.
 
+<img width="654" height="843" alt="image" src="https://github.com/user-attachments/assets/71412c45-4c88-4da5-9d11-56e181d8dc7f" />
 
+
+## Example Output (in Terminal)
+When you run npm test, Jest displays this output:
+<img width="1092" height="901" alt="image" src="https://github.com/user-attachments/assets/4e229dd4-171a-4026-89f2-9978e2289bf8" />
+
+## Adding Tests for a Class
