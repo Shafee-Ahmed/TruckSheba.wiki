@@ -33,3 +33,6 @@ npm install --save-dev jest
 "scripts": {
   "test": "jest"
 }
+
+To run all tests:
+npm test
