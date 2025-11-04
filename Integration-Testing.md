@@ -9,7 +9,7 @@
 
 ## Overview
 Integration Testing verifies that different modules of the TruckSheba project work correctly when combined.  
-Here, we test how the **User Service** and **Order Service** interact to create a valid booking order.
+Here, we test an example showing how the **User Service** and **Order Service** interact to create a valid booking order.
 
 ---
 
@@ -70,3 +70,89 @@ Then, update your package.json file as follows:
 }
 ```
 <img width="816" height="336" alt="image" src="https://github.com/user-attachments/assets/a9303958-fa37-4a4c-9942-6d0b064edbed" />
+
+## Step 2: Create the Source Files
+
+src/userService.js
+```
+// src/userService.js
+
+export function getUser(userId) {
+  const users = [
+    { id: 1, name: "Sadat Rahin" },
+    { id: 2, name: "Shafee Ahmed" },
+  ];
+  return users.find(u => u.id === userId) || null;
+}
+```
+<img width="623" height="265" alt="image" src="https://github.com/user-attachments/assets/a0b2ca84-add3-4f09-94ed-971dddbc3518" />
+
+src/orderService.js
+```
+// src/orderService.js
+
+import { getUser } from "./userService.js";
+
+export function createOrder(userId, orderDetails) {
+  const user = getUser(userId);
+  if (!user) {
+    throw new Error("User not found");
+  }
+
+  return {
+    orderId: Math.floor(Math.random() * 1000),
+    user,
+    details: orderDetails,
+    status: "Created"
+  };
+}
+
+```
+<img width="615" height="431" alt="image" src="https://github.com/user-attachments/assets/cd11eb19-9f53-4837-8dd3-60ea4c9df301" />
+
+## Step 3: Write the Integration Test
+integration.test.js
+```
+// integration.test.js
+import { createOrder } from "./src/orderService.js";
+
+describe("Integration Testing - Order Creation", () => {
+  test("should successfully create order for valid user", () => {
+    const order = createOrder(1, { item: "Truck Booking", amount: 1500 });
+    expect(order.user.name).toBe("Sadat Rahin");
+    expect(order.status).toBe("Created");
+  });
+
+  test("should fail for invalid user", () => {
+    expect(() => createOrder(99, { item: "Invalid Booking" }))
+      .toThrow("User not found");
+  });
+});
+
+```
+
+<img width="836" height="405" alt="image" src="https://github.com/user-attachments/assets/4679eb43-d48c-4f7d-9ca0-bdd391693403" />
+
+
+## Step 4: Run the Test
+
+Use the command:
+```
+npm test
+```
+If successful, you should see output similar to this:
+<img width="1152" height="406" alt="image" src="https://github.com/user-attachments/assets/81ea73f9-6ecd-47ab-8f04-db20ee6fd393" />
+
+## Conclusion
+
+Integration Testing confirms that the User Service and Order Service modules in TruckSheba interact seamlessly.
+It validates that inter-module data flow works correctly and ensures the system responds appropriately to both valid and invalid inputs.
+
+
+## References
+
+[Jest Official Documentation](https://jestjs.io/)
+
+[MDN: ES6 Modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
+
+[TruckSheba GitHub Repository](https://github.com/Shafee-Ahmed/TruckSheba)
