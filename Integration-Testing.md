@@ -50,5 +50,7 @@ Integration Testing/
 
 Create a new folder for integration testing and run the following commands:
 
-
-
+```
+npm init -y
+npm install --save-dev jest
+```
