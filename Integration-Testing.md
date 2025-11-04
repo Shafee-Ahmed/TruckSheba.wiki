@@ -40,3 +40,15 @@ Integration Testing/
 ├── src/
 │   ├── userService.js
 │   └── orderService.js
+```
+
+
+<img width="236" height="226" alt="image" src="https://github.com/user-attachments/assets/adfc631c-4ee7-449c-aff1-6b78a78b8715" />
+
+
+## Step 1: Initialize the Project
+
+Create a new folder for integration testing and run the following commands:
+
+
+
