@@ -54,3 +54,19 @@ Create a new folder for integration testing and run the following commands:
 npm init -y
 npm install --save-dev jest
 ```
+Then, update your package.json file as follows:
+```
+{
+  "name": "integration-testing",
+  "version": "1.0.0",
+  "description": "Integration testing example for TruckSheba",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
+```
+<img width="816" height="336" alt="image" src="https://github.com/user-attachments/assets/a9303958-fa37-4a4c-9942-6d0b064edbed" />
