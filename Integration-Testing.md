@@ -30,6 +30,25 @@ To ensure that:
 
 ---
 
+## Major Jest Tags and Their Uses
+Jest uses special functions (similar to tags in JUnit) to organize, run, and manage tests efficiently.
+
+
+
+| **Tag / Function** | **Purpose** | **Example Usage** |
+|---------------------|-------------|-------------------|
+| `describe()` | Groups related tests together, helping organize large test suites. | ```js\ndescribe('User Module Tests', () => { ... });\n``` |
+| `test()` / `it()` | Defines an individual test case. Both work the same way. | ```js\ntest('should return correct user', () => { ... });\n``` |
+| `beforeAll()` | Runs **once before all tests** in a `describe()` block. Useful for setup like connecting to a database. | ```js\nbeforeAll(() => connectToDB());\n``` |
+| `afterAll()` | Runs **once after all tests** finish. Used for cleanup tasks like closing connections. | ```js\nafterAll(() => closeDB());\n``` |
+| `beforeEach()` | Runs **before every test case**. Good for resetting test data or initializing variables. | ```js\nbeforeEach(() => resetMockData());\n``` |
+| `afterEach()` | Runs **after every test case**. Used for cleanup after each test. | ```js\nafterEach(() => clearTestCache());\n``` |
+| `expect()` | Used to **assert** conditions in tests. It compares actual vs. expected results. | ```js\nexpect(sum(2, 3)).toBe(5);\n``` |
+| `jest.fn()` | Creates a **mock function** for testing without real implementation. | ```js\nconst mockFn = jest.fn();\n``` |
+| `jest.mock()` | Mocks entire modules (e.g., APIs or files) to isolate tests. | ```js\njest.mock('./apiService.js');\n``` |
+
+
+
 ## Folder Structure
 
 ```plaintext
