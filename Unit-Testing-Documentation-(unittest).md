@@ -24,7 +24,7 @@ For JavaScript-based projects like ours, we use the **Jest** framework — a fas
 Jest uses special functions (similar to tags in JUnit) to organize, run, and manage tests efficiently.
 <html>
 <body>
-<!--StartFragment--><html><head></head><body>
+<!--StartFragment-->
 Tag / Function | Purpose | Example Usage
 -- | -- | --
 describe() | Groups related tests together, helping organize large test suites. | js describe('User Module Tests', () => { ... });
@@ -37,7 +37,7 @@ expect() | Used to assert conditions in tests. It compares actual vs. expected r
 jest.fn() | Creates a mock function for testing without real implementation. | js const mockFn = jest.fn();
 jest.mock() | Mocks entire modules (e.g., APIs or files) to isolate tests. | js jest.mock('./apiService.js');
 
-</body></html><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
 
