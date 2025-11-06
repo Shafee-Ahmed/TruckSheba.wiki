@@ -37,7 +37,8 @@ Jest uses special functions (similar to tags in JUnit) to organize, run, and man
 | `jest.fn()` | Creates a **mock function** for testing without real implementation. | ```js\nconst mockFn = jest.fn();\n``` |
 | `jest.mock()` | Mocks entire modules (e.g., APIs or files) to isolate tests. | ```js\njest.mock('./apiService.js');\n``` |
 
-
+## Setup Instructions
+To set up Jest for TruckSheba, follow these steps:
 
 ```bash
 # Step 1: Install Jest globally or locally in your project
