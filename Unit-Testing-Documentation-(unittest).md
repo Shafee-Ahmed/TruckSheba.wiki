@@ -20,6 +20,28 @@ For JavaScript-based projects like ours, we use the **Jest** framework — a fas
 
 ---
 
+## Major Jest Tags and Their Uses
+Jest uses special functions (similar to tags in JUnit) to organize, run, and manage tests efficiently.
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Tag / Function | Purpose | Example Usage
+-- | -- | --
+describe() | Groups related tests together, helping organize large test suites. | js describe('User Module Tests', () => { ... });
+test() / it() | Defines an individual test case. Both work the same way. | js test('should return correct user', () => { ... });
+beforeAll() | Runs once before all tests in a describe() block. Useful for setup like connecting to a database. | js beforeAll(() => connectToDB());
+afterAll() | Runs once after all tests finish. Used for cleanup tasks like closing connections. | js afterAll(() => closeDB());
+beforeEach() | Runs before every test case. Good for resetting test data or initializing variables. | js beforeEach(() => resetMockData());
+afterEach() | Runs after every test case. Used for cleanup after each test. | js afterEach(() => clearTestCache());
+expect() | Used to assert conditions in tests. It compares actual vs. expected results. | js expect(sum(2, 3)).toBe(5);
+jest.fn() | Creates a mock function for testing without real implementation. | js const mockFn = jest.fn();
+jest.mock() | Mocks entire modules (e.g., APIs or files) to isolate tests. | js jest.mock('./apiService.js');
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+
 ## Setup Instructions
 
 To set up Jest for TruckSheba, follow these steps:
