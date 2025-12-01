@@ -1,6 +1,6 @@
 # Meeting Agenda – Quick Notes (Agenda-2)
 
-**Date/Location:** 80/09/2025  
+**Date/Location:** 28/09/2025  
 **Meeting Chair:** Md. Usama Ifaj Nafiue  
 **Note Taker:** Ibnul Labib  
 
