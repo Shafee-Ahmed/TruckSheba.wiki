@@ -3,6 +3,9 @@
 ## Overview
 TruckSheba is built with **Next.js 14+** using the **App Router** with an MVC-inspired architecture. We leverage Next.js's file-based routing while maintaining separation of concerns through Models, Controllers, and modular components.
 
+## Folder Structure
+![WhatsApp Image 2025-12-02 at 1 55 54 PM](https://github.com/user-attachments/assets/5eb85313-1229-4b42-8937-f64893c11746)
+
 ## Why MVC in Next.js Over MVVM
 
 ### Why MVC Pattern in Next.js:
@@ -51,6 +54,7 @@ export class RouteService {
 
 // app/booking/page.tsx (Server Component)
 import BookingController from '@/app/lib/controllers/BookingController';
+
 
 export default async function BookingPage() {
   const vehicles = await BookingController.getAvailableVehicles();
